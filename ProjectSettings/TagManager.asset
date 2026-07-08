@@ -1,0 +1,71 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - wings
+  - Enemy
+  - Trap
+  - Bounds
+  - CheckPoint
+  - Camera
+  - NeedInit
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - BackGround
+  - Ground
+  - Trap
+  - Player
+  - Enemy
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Back3
+    uniqueID: 3984785515
+    locked: 0
+  - name: Back2
+    uniqueID: 462521857
+    locked: 0
+  - name: Back1
+    uniqueID: 1850180721
+    locked: 0
+  - name: Mid
+    uniqueID: 583967643
+    locked: 0
+  - name: Front1
+    uniqueID: 2785434075
+    locked: 0
+  - name: Front2
+    uniqueID: 1651943537
+    locked: 0
+  - name: Front3
+    uniqueID: 2932980673
+    locked: 0
